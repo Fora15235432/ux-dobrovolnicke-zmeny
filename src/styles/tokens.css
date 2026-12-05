@@ -1,0 +1,93 @@
+/*
+ * Design tokens – Simple Design System (SDS)
+ * Single source of truth for colors, typography, spacing, radii and sizes.
+ * Components never use raw values; they use these tokens (via the Tailwind
+ * theme mapping in src/index.css).
+ */
+:root {
+  /* ---------- Colors: text ---------- */
+  --sds-color-text-default-default: #1e1e1e;
+  /* SDS secondary text is #757575; darkened slightly to #707070 so it passes
+     WCAG AA (4.5:1) also on the grey #f5f5f5 surfaces. */
+  --sds-color-text-default-secondary: #707070;
+  --sds-color-text-neutral-default: #303030;
+  --sds-color-text-brand-on-brand: #f5f5f5;
+  --sds-color-text-disabled-default: #b3b3b3;
+  --sds-color-text-positive-default: #02542d;
+  --sds-color-text-warning-default: #682d03;
+  --sds-color-text-danger-default: #900b09;
+
+  /* ---------- Colors: background ---------- */
+  --sds-color-background-default-default: #ffffff;
+  --sds-color-background-default-secondary: #f5f5f5;
+  --sds-color-background-neutral-tertiary: #e3e3e3;
+  --sds-color-background-brand-default: #2c2c2c;
+  --sds-color-background-disabled-default: #d9d9d9;
+  --sds-color-background-positive-secondary: #cff7d3;
+  --sds-color-background-positive-tertiary: #ebffee;
+  --sds-color-background-warning-secondary: #fff1c2;
+  --sds-color-background-danger-secondary: #fdd3d0;
+  --sds-color-background-danger-tertiary: #fee9e7;
+
+  /* ---------- Colors: border ---------- */
+  --sds-color-border-default-default: #d9d9d9;
+  --sds-color-border-neutral-secondary: #767676;
+  --sds-color-border-disabled-default: #b3b3b3;
+  --sds-color-border-brand-default: #2c2c2c;
+  --sds-color-border-positive-default: #02542d;
+  --sds-color-border-warning-default: #682d03;
+  --sds-color-border-danger-default: #900b09;
+  --sds-color-border-focus: #1e1e1e;
+
+  /* ---------- Typography ---------- */
+  --sds-typography-body-font-family: "Inter", system-ui, sans-serif;
+  --sds-typography-body-font-family-strong: "Inter", system-ui, sans-serif;
+  --sds-typography-heading-font-family: "Inter", system-ui, sans-serif;
+  --sds-typography-body-font-weight-regular: 400;
+  --sds-typography-body-font-weight-strong: 600;
+  --sds-typography-heading-font-weight: 600;
+  --sds-typography-body-size-small: 14px;
+  --sds-typography-body-size-medium: 16px;
+  --sds-typography-subheading-size-small: 18px;
+  --sds-typography-heading-size-base: 24px;
+  --sds-typography-body-line-height: 1.4;
+  --sds-typography-heading-line-height: 1.2;
+  --sds-typography-single-line-height: 1;
+  --sds-typography-heading-letter-spacing: -0.02em;
+
+  /* ---------- Spacing ---------- */
+  --sds-size-space-050: 2px;
+  --sds-size-space-100: 4px;
+  --sds-size-space-150: 6px;
+  --sds-size-space-200: 8px;
+  --sds-size-space-300: 12px;
+  --sds-size-space-400: 16px;
+  --sds-size-space-600: 24px;
+  --sds-size-space-800: 32px;
+  --sds-size-space-1000: 40px;
+  --sds-size-space-1600: 64px;
+  --sds-size-space-2000: 80px;
+
+  /* ---------- Radius ---------- */
+  --sds-size-radius-100: 4px;
+  --sds-size-radius-200: 8px;
+  --sds-size-radius-300: 12px;
+  --sds-size-radius-400: 16px;
+  --sds-size-radius-full: 9999px;
+
+  /* ---------- Component sizes ---------- */
+  --sds-size-icon-small: 16px;
+  --sds-size-icon-medium: 20px;
+  --sds-size-icon-large: 40px;
+  --sds-size-tap-target: 44px; /* minimum click / tap target */
+  --sds-size-status-circle: 88px;
+  --sds-size-header-height: 72px;
+
+  /* ---------- Layout widths ---------- */
+  --sds-size-width-page: 1120px;
+  --sds-size-width-form: 720px;
+  --sds-size-width-narrow: 640px;
+  --sds-size-width-auth: 480px;
+  --sds-size-width-panel: 400px;
+  --sds-size-width-button: 200px;
+}

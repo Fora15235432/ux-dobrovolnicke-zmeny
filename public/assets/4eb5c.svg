@@ -1,0 +1,7 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Box">
+<rect x="0.75" y="0.75" width="18.5" height="18.5" rx="3.25" fill="#2C2C2C"/>
+<rect x="0.75" y="0.75" width="18.5" height="18.5" rx="3.25" stroke="#2C2C2C" stroke-width="1.5"/>
+<path id="Check" d="M5 10L8.5 13.5L15 6.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+</g>
+</svg>

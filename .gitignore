@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.figma/
+AGENTS.md
+CLAUDE.md
+.vscode/
+.DS_Store
+*.log

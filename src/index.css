@@ -1,0 +1,153 @@
+@import 'tailwindcss';
+@import './styles/tokens.css';
+
+/* Inter font (SDS typeface), bundled locally via @fontsource. */
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/600.css';
+
+/* Remove Tailwind's default palette so only SDS colors can be used. */
+@theme {
+  --color-*: initial;
+}
+
+/* Map SDS tokens to Tailwind utilities (e.g. bg-surface-subtle, gap-400). */
+@theme inline {
+  --font-body: var(--sds-typography-body-font-family);
+  --font-strong: var(--sds-typography-body-font-family-strong);
+
+  --color-ink: var(--sds-color-text-default-default);
+  --color-ink-muted: var(--sds-color-text-default-secondary);
+  --color-ink-neutral: var(--sds-color-text-neutral-default);
+  --color-ink-on-brand: var(--sds-color-text-brand-on-brand);
+  --color-ink-disabled: var(--sds-color-text-disabled-default);
+  --color-ink-positive: var(--sds-color-text-positive-default);
+  --color-ink-warning: var(--sds-color-text-warning-default);
+  --color-ink-danger: var(--sds-color-text-danger-default);
+
+  --color-surface: var(--sds-color-background-default-default);
+  --color-surface-subtle: var(--sds-color-background-default-secondary);
+  --color-surface-neutral: var(--sds-color-background-neutral-tertiary);
+  --color-surface-brand: var(--sds-color-background-brand-default);
+  --color-surface-disabled: var(--sds-color-background-disabled-default);
+  --color-surface-positive: var(--sds-color-background-positive-secondary);
+  --color-surface-positive-soft: var(--sds-color-background-positive-tertiary);
+  --color-surface-warning: var(--sds-color-background-warning-secondary);
+  --color-surface-danger: var(--sds-color-background-danger-secondary);
+  --color-surface-danger-soft: var(--sds-color-background-danger-tertiary);
+
+  --color-line: var(--sds-color-border-default-default);
+  --color-line-strong: var(--sds-color-border-neutral-secondary);
+  --color-line-disabled: var(--sds-color-border-disabled-default);
+  --color-line-brand: var(--sds-color-border-brand-default);
+  --color-line-positive: var(--sds-color-border-positive-default);
+  --color-line-warning: var(--sds-color-border-warning-default);
+  --color-line-danger: var(--sds-color-border-danger-default);
+  --color-line-focus: var(--sds-color-border-focus);
+
+  --spacing-050: var(--sds-size-space-050);
+  --spacing-100: var(--sds-size-space-100);
+  --spacing-150: var(--sds-size-space-150);
+  --spacing-200: var(--sds-size-space-200);
+  --spacing-300: var(--sds-size-space-300);
+  --spacing-400: var(--sds-size-space-400);
+  --spacing-600: var(--sds-size-space-600);
+  --spacing-800: var(--sds-size-space-800);
+  --spacing-1000: var(--sds-size-space-1000);
+  --spacing-1600: var(--sds-size-space-1600);
+  --spacing-2000: var(--sds-size-space-2000);
+  --spacing-icon-sm: var(--sds-size-icon-small);
+  --spacing-icon-md: var(--sds-size-icon-medium);
+  --spacing-icon-lg: var(--sds-size-icon-large);
+  --spacing-tap: var(--sds-size-tap-target);
+  --spacing-status: var(--sds-size-status-circle);
+  --spacing-header: var(--sds-size-header-height);
+
+  --container-page: var(--sds-size-width-page);
+  --container-form: var(--sds-size-width-form);
+  --container-narrow: var(--sds-size-width-narrow);
+  --container-auth: var(--sds-size-width-auth);
+  --container-panel: var(--sds-size-width-panel);
+  --container-button: var(--sds-size-width-button);
+
+  --radius-100: var(--sds-size-radius-100);
+  --radius-200: var(--sds-size-radius-200);
+  --radius-300: var(--sds-size-radius-300);
+  --radius-400: var(--sds-size-radius-400);
+  --radius-full: var(--sds-size-radius-full);
+}
+
+/* SDS text styles */
+@utility type-heading {
+  font-family: var(--sds-typography-heading-font-family);
+  font-size: var(--sds-typography-heading-size-base);
+  font-weight: var(--sds-typography-heading-font-weight);
+  line-height: var(--sds-typography-heading-line-height);
+  letter-spacing: var(--sds-typography-heading-letter-spacing);
+}
+
+@utility type-subheading {
+  font-family: var(--sds-typography-body-font-family-strong);
+  font-size: var(--sds-typography-subheading-size-small);
+  font-weight: var(--sds-typography-body-font-weight-strong);
+  line-height: var(--sds-typography-body-line-height);
+}
+
+@utility type-body {
+  font-family: var(--sds-typography-body-font-family);
+  font-size: var(--sds-typography-body-size-medium);
+  font-weight: var(--sds-typography-body-font-weight-regular);
+  line-height: var(--sds-typography-body-line-height);
+}
+
+@utility type-body-strong {
+  font-family: var(--sds-typography-body-font-family-strong);
+  font-size: var(--sds-typography-body-size-medium);
+  font-weight: var(--sds-typography-body-font-weight-strong);
+  line-height: var(--sds-typography-body-line-height);
+}
+
+@utility type-body-small {
+  font-family: var(--sds-typography-body-font-family);
+  font-size: var(--sds-typography-body-size-small);
+  font-weight: var(--sds-typography-body-font-weight-regular);
+  line-height: var(--sds-typography-body-line-height);
+}
+
+@utility type-body-small-strong {
+  font-family: var(--sds-typography-body-font-family-strong);
+  font-size: var(--sds-typography-body-size-small);
+  font-weight: var(--sds-typography-body-font-weight-strong);
+  line-height: var(--sds-typography-body-line-height);
+}
+
+/* Single-line label used in buttons, tags and inputs */
+@utility type-single-line {
+  font-family: var(--sds-typography-body-font-family);
+  font-size: var(--sds-typography-body-size-medium);
+  font-weight: var(--sds-typography-body-font-weight-regular);
+  line-height: var(--sds-typography-single-line-height);
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--sds-typography-body-font-family);
+    color: var(--sds-color-text-default-default);
+    background: var(--sds-color-background-default-default);
+  }
+
+  /* Clearly visible keyboard focus everywhere */
+  :focus-visible {
+    outline: 2px solid var(--sds-color-border-focus);
+    outline-offset: 2px;
+  }
+
+  /* Headings focused programmatically after navigation need no ring */
+  [tabindex="-1"]:focus {
+    outline: none;
+  }
+}
